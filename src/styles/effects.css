@@ -1,0 +1,100 @@
+/* ───── Page intro ───── */
+.intro-overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--bg);
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+.intro-overlay .label {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--fg-dim);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.intro-overlay .num {
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  min-width: 4ch;
+  text-align: right;
+}
+.intro-overlay .bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  background: var(--accent);
+  transform-origin: 0 50%;
+  width: 100%;
+  transform: scaleX(0);
+}
+
+/* ───── Text reveal (split) ───── */
+.split-mask .word,
+.split-mask .char {
+  display: inline-block;
+}
+.line-mask {
+  display: block;
+  overflow: hidden;
+}
+
+/* ───── Image hover scrub ───── */
+.scrub-img {
+  transition: transform var(--dur-slow) var(--ease-out-expo);
+}
+.scrub-img:hover { transform: scale(1.04); }
+
+/* ───── Floating tag (cursor follower for projects) ───── */
+.float-tag {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  background: var(--accent);
+  color: var(--bg);
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  z-index: 50;
+  opacity: 0;
+  transform: translate(-50%, -150%) scale(0.8);
+  transition: opacity var(--dur-fast) ease, transform var(--dur-fast) var(--ease-out-back);
+}
+.float-tag.is-visible {
+  opacity: 1;
+  transform: translate(-50%, -150%) scale(1);
+}
+
+/* ───── Section index pill (right side) ───── */
+.section-index {
+  position: fixed;
+  right: var(--gutter);
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 90;
+  display: grid;
+  gap: 0.8rem;
+  pointer-events: none;
+}
+@media (max-width: 860px) { .section-index { display: none; } }
+.section-index .dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--fg-mute);
+  transition: transform var(--dur-fast) ease, background var(--dur-fast) ease;
+}
+.section-index .dot.is-active {
+  background: var(--accent);
+  transform: scale(2);
+}

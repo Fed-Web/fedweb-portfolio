@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a3e635"/>
+      <stop offset="100%" stop-color="#d4ff3a"/>
+    </linearGradient>
+    <linearGradient id="logoFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a3e635" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#d4ff3a" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Leaf shape -->
+  <path
+    d="M32 6 C46 8 54 18 54 32 C54 44 46 54 32 58 C18 54 10 44 10 32 C10 18 18 8 32 6 Z"
+    fill="url(#logoFill)"
+  />
+  <path
+    d="M32 6 C46 8 54 18 54 32 C54 44 46 54 32 58 C18 54 10 44 10 32 C10 18 18 8 32 6 Z"
+    stroke="url(#logoGradient)"
+    stroke-width="2.5"
+    fill="none"
+    stroke-linecap="round"
+  />
+
+  <!-- Network lines -->
+  <g stroke="#d4ff3a" stroke-width="1.2" opacity="0.55">
+    <line x1="32" y1="20" x2="22" y2="30"/>
+    <line x1="32" y1="20" x2="42" y2="30"/>
+    <line x1="22" y1="30" x2="42" y2="30"/>
+    <line x1="22" y1="30" x2="28" y2="42"/>
+    <line x1="42" y1="30" x2="36" y2="42"/>
+    <line x1="28" y1="42" x2="36" y2="42"/>
+  </g>
+
+  <!-- Network nodes -->
+  <g fill="#d4ff3a">
+    <circle cx="32" cy="20" r="3"/>
+    <circle cx="22" cy="30" r="2.5"/>
+    <circle cx="42" cy="30" r="2.5"/>
+    <circle cx="28" cy="42" r="2"/>
+    <circle cx="36" cy="42" r="2"/>
+  </g>
+</svg>
