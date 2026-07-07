@@ -10,10 +10,6 @@ export const FAQ: readonly FaqEntry[] = [
     a: 'Tenang. Aku bantu copywriting dan rancang struktur konten supaya pesannya nendang. Kalau butuh logo, aku punya rekan desainer yang bisa kerja barengan, atau kamu bisa pakai versi sederhana dulu dan upgrade nanti.',
   },
   {
-    q: 'Bisa edit sendiri setelah jadi?',
-    a: 'Bisa. Aku siapkan dengan CMS yang bahasa manusia, atau aku training kamu langsung lewat Google Meet. Kalau lebih suka tinggal terima beres, aku juga buka paket maintenance bulanan.',
-  },
-  {
     q: 'Kenapa harus Fed.Web, bukan agency atau template?',
     a: 'Template murah tapi sama dengan ribuan orang lain. Agency bagus tapi seringkali overkill dan lambat. Aku posisinya di tengah: kustom, cepat, dan kamu ngomong langsung sama orang yang ngerjain.',
   },
