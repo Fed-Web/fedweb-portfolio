@@ -3,7 +3,7 @@ import { SITE, buildWhatsAppUrl } from '../config/site';
 
 export function Hero(): string {
   const ctaUrl = buildWhatsAppUrl(
-    `Halo ${SITE.author.name}, aku mau diskusi proyek bareng Fed.Web.`
+    `Halo ${SITE.author.name}, aku mau diskusi proyek bareng FedWeb.`
   );
 
   return html`
@@ -20,22 +20,19 @@ export function Hero(): string {
           <span class="mono">${SITE.author.location}</span>
         </div>
 
+        <!-- H1 tunggal — keyword utama untuk SEO -->
         <h1 class="hero-title" data-hero-title>
           <span class="row">
-            <span class="line-mask"><span class="word">Bikin</span></span>
-            <span class="line-mask"><span class="word serif">website</span></span>
-            <span class="line-mask"><span class="word">yang</span></span>
+            <span class="line-mask"><span class="word">Jasa</span></span>
+            <span class="line-mask"><span class="word serif">Pembuatan</span></span>
           </span>
           <span class="row">
-            <span class="line-mask"><span class="word accent">jualan</span></span>
-            <span class="line-mask"><span class="word">—</span></span>
-            <span class="line-mask"><span class="word">bukan</span></span>
+            <span class="line-mask"><span class="word accent">Website</span></span>
+            <span class="line-mask"><span class="word">Modern</span></span>
           </span>
           <span class="row">
-            <span class="line-mask"><span class="word">cuma</span></span>
-            <span class="line-mask"><span class="word serif">cantik</span></span>
             <span class="line-mask"><span class="word">di</span></span>
-            <span class="line-mask"><span class="word">layar.</span></span>
+            <span class="line-mask"><span class="word serif">Medan</span></span>
           </span>
         </h1>
 
@@ -43,8 +40,8 @@ export function Hero(): string {
           <div>
             <p class="lead">
               Studio satu orang. Aku <em>Fedricko</em>, dan aku bantu bisnis kecil sampai
-              brand serius punya kehadiran online yang ringan, indah, dan
-              <em>benar-benar</em> mengundang pelanggan.
+              brand serius di <strong>Medan &amp; Sumatera Utara</strong> punya kehadiran
+              online yang ringan, indah, dan <em>benar-benar</em> mengundang pelanggan.
             </p>
             <div class="hero-actions" style="margin-top: 1.5rem;">
               <a href="${ctaUrl}" class="btn btn--primary" target="_blank" rel="noopener" data-magnetic data-cursor="link">

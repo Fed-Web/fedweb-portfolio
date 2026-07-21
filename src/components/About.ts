@@ -3,7 +3,7 @@ import { SITE } from '../config/site';
 
 export function About(): string {
   return html`
-    <section class="section" id="about">
+    <section class="section" id="about" aria-labelledby="about-heading">
       <div class="container">
         <span class="eyebrow" data-reveal>Cerita Singkat</span>
 
@@ -42,10 +42,12 @@ export function About(): string {
             </div>
           </div>
 
-          <h2 class="about-lead" data-split-lines>
-            Aku percaya website yang bagus itu sederhana: <em>cepat dibuka</em>,
-            <span class="accent">enak dibaca</span>, dan jelas mau ngajak ngapain.
-            Selebihnya cuma dekorasi yang menghambat.
+          <h2 id="about-heading" class="about-lead" data-split-lines>
+            Web developer asal <span class="accent">Medan, Sumatera Utara</span> — aku
+            percaya website yang bagus itu sederhana: <em>cepat dibuka</em>,
+            enak dibaca, dan jelas mau ngajak ngapain.
+            Gaya gelapku ini cuma branding personal —
+            desain yang aku bikin selalu mengikuti identitas bisnismu.
           </h2>
         </div>
       </div>

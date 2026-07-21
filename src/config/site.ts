@@ -1,21 +1,21 @@
 import type { SiteConfig } from '../types';
 
 export const SITE: SiteConfig = {
-  name: 'Fed.Web',
+  name: 'FedWeb',
   tagline: 'Studio satu orang. Website yang bukan cuma indah, tapi jualan.',
   description:
-    'Fed.Web adalah studio independen yang fokus pada pembuatan website jualan, landing page, dan aplikasi web yang ringan, cepat, dan konversinya tinggi.',
+    'FedWeb adalah studio web profesional di Medan, Sumatera Utara — fokus pada pembuatan landing page, company profile, dan web app modern yang cepat, ringan, dan konversinya tinggi.',
   author: {
     name: 'Fedricko Irawan',
     role: 'Independent Web Designer & Developer',
-    location: 'Indonesia · Remote',
+    location: 'Medan, Sumatera Utara',
     age: 17,
   },
   contact: {
     whatsapp: '6282275187275',
     whatsappFormatted: '+62 822-7518-7275',
-    instagram: 'fed.web',
-    email: 'hello@fed.web',
+    instagram: 'fedweb.site',
+    email: 'hello@fedweb.site',
   },
 };
 

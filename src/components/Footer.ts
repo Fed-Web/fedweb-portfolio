@@ -21,7 +21,8 @@ export function Footer(): string {
             <h4>Studio</h4>
             <p>${SITE.name}</p>
             <p>${SITE.author.role}</p>
-            <p>${SITE.author.location}</p>
+            <p>Medan, Sumatera Utara</p>
+            <p>Melayani seluruh Indonesia</p>
           </div>
           <div class="footer-col">
             <h4>Navigasi</h4>
@@ -45,9 +46,9 @@ export function Footer(): string {
         </div>
 
         <div class="footer-meta">
-          <span>© ${year} ${SITE.name}. Built with care.</span>
+          <span>© ${year} ${SITE.name}. Jasa Pembuatan Website Medan.</span>
           <span>Last updated ${new Date().toLocaleDateString('id-ID', { month: 'short', year: 'numeric' })}</span>
-          <span>Made in Indonesia</span>
+          <span>Made in Indonesia 🇮🇩</span>
         </div>
       </div>
     </footer>

@@ -7,16 +7,17 @@ export function Contact(): string {
   );
 
   return html`
-    <section class="contact-band" id="contact">
+    <section class="contact-band" id="contact" aria-labelledby="contact-heading">
       <div class="container">
         <span class="eyebrow" data-reveal>Saatnya Mulai</span>
-        <h2 class="section-title" data-reveal style="margin-top: 1.5rem;">
+        <h2 id="contact-heading" class="section-title" data-reveal style="margin-top: 1.5rem;">
           Punya ide?<br />
           <span class="serif">Mari bicarakan.</span>
         </h2>
         <p data-reveal style="max-width: 50ch; margin: 1.5rem auto 2.5rem; color: var(--fg-dim);">
-          Aku baca tiap pesan yang masuk. Tidak ada bot, tidak ada CS, langsung
-          ke orangnya. Jawaban biasanya datang dalam jam yang sama.
+          Aku baca tiap pesan yang masuk. Tidak ada bot, tidak ada CS — langsung
+          ke orangnya. Studio web di <strong>Medan</strong> yang fast-response,
+          jawaban biasanya datang dalam jam yang sama.
         </p>
         <div data-reveal style="display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap;">
           <a href="${ctaUrl}" class="btn btn--primary" target="_blank" rel="noopener" data-magnetic data-cursor="link">

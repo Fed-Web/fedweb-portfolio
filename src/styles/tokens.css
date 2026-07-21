@@ -44,6 +44,31 @@
   --radius-lg: 22px;
 }
 
+/* ─── Light mode overrides ─── */
+[data-theme="light"] {
+  --bg: #ffffff;
+  --bg-1: #fafafa;
+  --bg-2: #f4f4f5;
+  --surface: rgba(0, 0, 0, 0.025);
+  --border: rgba(0, 0, 0, 0.08);
+  --border-strong: rgba(0, 0, 0, 0.15);
+
+  --fg: #09090b;
+  --fg-dim: #52525b;
+  --fg-mute: #a1a1aa;
+
+  --accent: #09090b;
+  --accent-soft: rgba(0, 0, 0, 0.04);
+  --accent-glow: rgba(0, 0, 0, 0.08);
+}
+
+/* ─── Smooth global theme transition ─── */
+html {
+  transition:
+    background-color 0.4s ease,
+    color 0.4s ease;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -54,3 +79,4 @@
     scroll-behavior: auto !important;
   }
 }
+

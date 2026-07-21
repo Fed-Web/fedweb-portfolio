@@ -28,6 +28,7 @@ import { initHeroAnim } from './behaviors/heroAnim';
 import { initScrollProgress } from './behaviors/scrollProgress';
 import { initSplitLines } from './behaviors/splitLines';
 import { playIntro } from './behaviors/intro';
+import { initThemeToggle } from './behaviors/themeToggle';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -63,6 +64,7 @@ const start = () => {
   initSplitLines();
   initScrollProgress();
   initHeroAnim();
+  initThemeToggle();
 
   // Refresh ScrollTrigger after layout settles (fonts, images)
   requestAnimationFrame(() => ScrollTrigger.refresh());

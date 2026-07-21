@@ -4,11 +4,11 @@ import { renderIcon } from '../utils/icons';
 
 export function Services(): string {
   return html`
-    <section class="section" id="services">
+    <section class="section" id="services" aria-labelledby="services-heading">
       <div class="container">
         <span class="eyebrow" data-reveal>Yang Bisa Aku Bikin</span>
-        <h2 class="section-title" data-reveal style="margin-top: 1.5rem;">
-          Empat layanan,<br />satu obsesi: <span class="serif">hasil</span>.
+        <h2 id="services-heading" class="section-title" data-reveal style="margin-top: 1.5rem;">
+          Layanan <span class="serif">Pembuatan Website</span><br />Profesional di Medan
         </h2>
 
         <div class="services-grid">
