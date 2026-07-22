@@ -258,7 +258,6 @@
 .service-card .title {
   font-size: clamp(1.4rem, 2.2vw, 1.8rem);
   letter-spacing: -0.02em;
-  margin-top: auto;
 }
 .service-card .desc {
   color: var(--fg-dim);
@@ -270,7 +269,7 @@
   display: grid;
   gap: 0.4rem;
   padding-top: 1rem;
-  margin-top: 0.5rem;
+  margin-top: auto;
   border-top: 1px dashed var(--border);
   font-size: 0.85rem;
   color: var(--fg-dim);
