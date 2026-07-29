@@ -23,25 +23,23 @@ export function Hero(): string {
         <!-- H1 tunggal — keyword utama untuk SEO -->
         <h1 class="hero-title" data-hero-title>
           <span class="row">
-            <span class="line-mask"><span class="word">Jasa</span></span>
-            <span class="line-mask"><span class="word serif">Pembuatan</span></span>
+            <span class="line-mask"><span class="word">Ubah</span></span>
+            <span class="line-mask"><span class="word serif">Trafik</span></span>
           </span>
           <span class="row">
-            <span class="line-mask"><span class="word accent">Website</span></span>
-            <span class="line-mask"><span class="word">Modern</span></span>
+            <span class="line-mask"><span class="word accent">Jadi</span></span>
+            <span class="line-mask"><span class="word">Omzet</span></span>
           </span>
           <span class="row">
-            <span class="line-mask"><span class="word">di</span></span>
-            <span class="line-mask"><span class="word serif">Medan</span></span>
+            <span class="line-mask"><span class="word">Lewat</span></span>
+            <span class="line-mask"><span class="word serif">Web &amp; Ads</span></span>
           </span>
         </h1>
 
         <div class="hero-bottom" data-reveal>
           <div>
             <p class="lead">
-              Studio satu orang. Aku <em>Fedricko</em>, dan aku bantu bisnis kecil sampai
-              brand serius di <strong>Medan &amp; Sumatera Utara</strong> punya kehadiran
-              online yang ringan, indah, dan <em>benar-benar</em> mengundang pelanggan.
+              Kami bantu business owner mendatangkan leads berkualitas dan menaikkan omzet lewat integrasi <strong>Website Premium</strong> yang cepat &amp; <strong>Kampanye Iklan Digital</strong> yang presisi. Bukan sekadar bikin web bagus, tapi mencetak konversi.
             </p>
             <div class="hero-actions" style="margin-top: 1.5rem;">
               <a href="${ctaUrl}" class="btn btn--primary" target="_blank" rel="noopener" data-magnetic data-cursor="link">
@@ -57,15 +55,15 @@ export function Hero(): string {
           <div class="hero-stats" data-reveal-stagger>
             <div class="stat">
               <div class="num" data-counter="40" data-suffix="+">0<span class="accent">+</span></div>
-              <div class="lab">Website tayang</div>
+              <div class="lab">Bisnis bertumbuh</div>
             </div>
             <div class="stat">
-              <div class="num" data-counter="2" data-suffix=" thn">0<span class="accent"> thn</span></div>
-              <div class="lab">Pengalaman</div>
+              <div class="num" data-counter="3" data-suffix="x">0<span class="accent">x</span></div>
+              <div class="lab">Rata-rata ROI Ads</div>
             </div>
             <div class="stat">
               <div class="num" data-counter="98" data-suffix="%">0<span class="accent">%</span></div>
-              <div class="lab">Klien balik lagi</div>
+              <div class="lab">Tingkat kepuasan</div>
             </div>
           </div>
         </div>

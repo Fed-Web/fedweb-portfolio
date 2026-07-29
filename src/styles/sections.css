@@ -941,6 +941,7 @@
   font-size: 1.6rem;
   font-weight: 500;
   box-shadow: 0 6px 24px var(--accent-glow);
+  object-fit: cover;
 }
 .about-card-head .name {
   font-size: 1.05rem;

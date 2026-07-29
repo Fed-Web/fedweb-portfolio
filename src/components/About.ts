@@ -11,14 +11,14 @@ export function About(): string {
           <div data-reveal>
             <div class="about-card">
               <div class="about-card-head">
-                <span class="avatar" aria-hidden="true">F</span>
+                <img class="avatar" src="/logo.svg" alt="${SITE.author.name}" style="background: rgba(163, 230, 53, 0.05); padding: 8px; border-radius: 50%;" />
                 <div>
                   <p class="name">${SITE.author.name}</p>
                   <p class="role mono">${SITE.author.role}</p>
                 </div>
               </div>
               <div class="about-card-body">
-                <p class="signature serif">"Hasilnya jelas, prosesnya rapi."</p>
+                <p class="signature serif">"Website tanpa ads itu sepi, ads tanpa website bagus itu boncos. Kami gabungkan keduanya untuk bisnismu."</p>
               </div>
             </div>
 
@@ -28,12 +28,8 @@ export function About(): string {
                 <div class="val">${SITE.author.location}</div>
               </div>
               <div class="item">
-                <div class="key">Umur</div>
-                <div class="val">${SITE.author.age} tahun</div>
-              </div>
-              <div class="item">
                 <div class="key">Spesialisasi</div>
-                <div class="val">Web Modern</div>
+                <div class="val">Web &amp; Ads Funnel</div>
               </div>
               <div class="item">
                 <div class="key">Sejak</div>
@@ -43,11 +39,7 @@ export function About(): string {
           </div>
 
           <h2 id="about-heading" class="about-lead" data-split-lines>
-            Web developer asal <span class="accent">Medan, Sumatera Utara</span> — aku
-            percaya website yang bagus itu sederhana: <em>cepat dibuka</em>,
-            enak dibaca, dan jelas mau ngajak ngapain.
-            Gaya gelapku ini cuma branding personal —
-            desain yang aku bikin selalu mengikuti identitas bisnismu.
+            Growth partner asal <span class="accent">Medan, Sumatera Utara</span> — kami percaya website yang bagus itu sia-sia kalau tidak didatangi pengunjung. Karena itu, kami tidak cuma men-coding website super cepat, tapi juga membantu business owner merancang strategi funnel landing page &amp; campaign iklan digital yang mendatangkan profit.
           </h2>
         </div>
       </div>

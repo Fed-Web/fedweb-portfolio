@@ -2,12 +2,12 @@ import type { SiteConfig } from '../types';
 
 export const SITE: SiteConfig = {
   name: 'FedWeb',
-  tagline: 'Studio satu orang. Website yang bukan cuma indah, tapi jualan.',
+  tagline: 'Solusi Bisnis Digital: Web Premium & Iklan High-Converting.',
   description:
-    'FedWeb adalah studio web profesional di Medan, Sumatera Utara — fokus pada pembuatan landing page, company profile, dan web app modern yang cepat, ringan, dan konversinya tinggi.',
+    'FedWeb membantu business owner mendatangkan leads & sales dengan memadukan pembuatan Website Premium dan setup Kampanye Iklan Digital yang berorientasi hasil.',
   author: {
-    name: 'Fedricko Irawan',
-    role: 'Independent Web Designer & Developer',
+    name: 'FedWeb Founder',
+    role: 'Growth Partner (Web Developer & Ads Specialist)',
     location: 'Medan, Sumatera Utara',
     age: 17,
   },

@@ -3,32 +3,32 @@ import type { ProcessStep } from '../types';
 export const PROCESS: readonly ProcessStep[] = [
   {
     num: '01',
-    title: 'Ngobrol Dulu',
+    title: 'Riset Strategi Funnel',
     description:
-      'Cerita ide, tujuan, dan budget kamu lewat WhatsApp. Tidak ada slide deck, tidak ada formalitas. Cuma diskusi yang to the point.',
+      'Menganalisis kompetitor, audiens, dan produk bisnismu untuk menentukan struktur penawaran website dan budget iklan awal.',
   },
   {
     num: '02',
-    title: 'Sepakat',
+    title: 'Copywriting & Desain',
     description:
-      'Aku rangkum scope, deliverables, dan harga. Kalau cocok, kita lanjut. DP 50% dan timer mulai berjalan.',
+      'Menulis copywriting yang menjual (headline s/d tombol aksi) dan mendesain layout kustom yang representatif untuk brand-mu.',
   },
   {
     num: '03',
-    title: 'Kerjain',
+    title: 'Web Dev & Tracking Setup',
     description:
-      'Eksekusi 24-72 jam buat landing page, atau timeline yang jelas buat scope lebih besar. Update progress lewat link preview.',
+      'Men-coding website agar super ringan diakses handphone, serta memasang pixel iklan untuk merekam data customer.',
   },
   {
     num: '04',
-    title: 'Revisi',
+    title: 'Setup Campaign Iklan',
     description:
-      'Dua sampai tiga ronde revisi gratis sampai hasilnya pas di hati. Tidak ada bolak-balik tanpa arah, semua tertulis.',
+      'Merancang materi visual iklan, menyusun target audiens di platform iklan digital, dan meluncurkan iklan mengarah ke website baru.',
   },
   {
     num: '05',
-    title: 'Tayang',
+    title: 'Optimasi & Scale Up',
     description:
-      'Website hidup di domainmu, pelunasan masuk, dan kamu pegang kendali penuh. Aku tetap standby buat support pasca-launch.',
+      'Memantau data harian iklan dan website, melakukan penyesuaian copywriting / kreatif iklan demi menaikkan penjualan dan menurunkan biaya iklan.',
   },
 ];

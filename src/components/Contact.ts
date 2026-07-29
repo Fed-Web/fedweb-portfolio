@@ -15,8 +15,8 @@ export function Contact(): string {
           <span class="serif">Mari bicarakan.</span>
         </h2>
         <p data-reveal style="max-width: 50ch; margin: 1.5rem auto 2.5rem; color: var(--fg-dim);">
-          Aku baca tiap pesan yang masuk. Tidak ada bot, tidak ada CS — langsung
-          ke orangnya. Studio web di <strong>Medan</strong> yang fast-response,
+          Kami membaca setiap pesan yang masuk. Tidak ada bot, tidak ada CS — langsung
+          ditangani secara profesional. Studio web di <strong>Medan</strong> yang fast-response,
           jawaban biasanya datang dalam jam yang sama.
         </p>
         <div data-reveal style="display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap;">
